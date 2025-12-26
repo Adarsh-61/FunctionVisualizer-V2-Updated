@@ -1,0 +1,41 @@
+# Core Framework
+streamlit
+langchain
+langchain-core
+langchain-community
+
+# Ollama Integration
+langchain-ollama
+ollama
+
+# Document Processing
+PyMuPDF
+pdfplumber
+docx2txt
+python-docx
+
+# Vector Store and Embeddings
+faiss-cpu
+
+# Text Processing
+sentence-transformers
+transformers
+torch
+tokenizers
+
+# Utilities
+numpy
+pandas
+joblib
+psutil
+
+# Development and Testing
+pytest
+pytest-asyncio
+black
+flake8
+
+# Optional for enhanced features
+opencv-python
+Pillow
+matplotlib
